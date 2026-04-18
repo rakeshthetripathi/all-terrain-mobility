@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ATM Hub | Full Project Disclosure</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;700;900&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        'technical-bg': '#f8fafc',
+                        'blueprint-bg': '#0a192f',
+                        'at-cyan': '#14b8a6',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Inter', sans-serif; transition: background-color 0.5s ease; }
+        h1, h2, h3 { font-family: 'Outfit', sans-serif; }
+        .blueprint-grid {
+            background-size: 50px 50px;
+            background-image: 
+                linear-gradient(to right, rgba(20, 184, 166, 0.05) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(20, 184, 166, 0.05) 1px, transparent 1px);
+        }
+        .roadmap-line {
+            width: 2px;
+            background: linear-gradient(to bottom, #14b8a6, #38bdf8);
+            height: 100%;
+            position: absolute;
+            left: 15px;
+            top: 0;
+        }
+    </style>
+</head>
+<body id="mainBody" class="light-mode bg-slate-50 text-slate-900 blueprint-grid min-h-screen p-8 pt-16">
+
+    <!-- THEME TOGGLE -->
+    <button onclick="toggleTheme()" class="fixed top-6 right-6 p-4 rounded-full bg-slate-200/50 border border-slate-300 backdrop-blur-xl hover:bg-white transition-all z-50">
+        <span id="themeIcon">☀️</span>
+    </button>
+
+    <!-- NAVIGATION HUB LINK -->
+    <a href="../../personal_hub.html" class="fixed top-6 left-6 text-teal-600 font-black tracking-widest border border-teal-200 px-6 py-2 rounded-full uppercase text-[10px] backdrop-blur-xl transition hover:bg-teal-50 z-50 shadow-sm bg-white/50">
+        ← BACK TO HUB
+    </a>
+
+    <div class="max-w-7xl mx-auto space-y-12">
+        
+        <!-- HEADER -->
+        <div class="bg-white border border-slate-200 rounded-3xl p-12 shadow-sm relative overflow-hidden">
+            <div class="relative z-10">
+                <div class="text-teal-600 text-[11px] font-black uppercase tracking-[0.3em] mb-4">Project: All-Terrain Mobility Vehicle // Status: GEOMETRY VALIDATION</div>
+                <h1 class="text-6xl font-black mb-6 tracking-tight uppercase leading-none text-slate-900">Mission Objective</h1>
+                <p class="text-slate-500 max-w-4xl text-2xl font-medium leading-relaxed">
+                    To provide <strong>absolute independence</strong> for those with mobility challenges, enabling them to traverse multi-story buildings and rough outdoor terrain manually, without any reliance on electric power or external charging.
+                </p>
+            </div>
+            <div class="absolute -right-20 -top-20 w-80 h-80 bg-teal-500/5 rounded-full blur-[100px]"></div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+            
+            <!-- SIDEBAR: SCOPE & INTELLIGENCE -->
+            <div class="lg:col-span-4 space-y-8">
+                
+                <!-- PROJECT SCOPE -->
+                <div class="bg-white border border-slate-200 rounded-3xl p-8 shadow-sm">
+                    <h3 class="text-xs font-black uppercase tracking-widest text-teal-600 mb-6 border-b border-teal-50 pb-3">Engineering Scope</h3>
+                    <div class="space-y-4 text-sm font-semibold text-slate-600">
+                        <div class="flex justify-between border-b border-slate-50 pb-2"><span>STAIR RISER</span> <span class="text-slate-900">20 CM</span></div>
+                        <div class="flex justify-between border-b border-slate-50 pb-2"><span>MAX WIDTH</span> <span class="text-slate-900">&lt; 80 CM</span></div>
+                        <div class="flex justify-between border-b border-slate-50 pb-2"><span>TARGET LOAD</span> <span class="text-slate-900">75 KG</span></div>
+                        <div class="flex justify-between border-b border-slate-50 pb-2"><span>DRIVE TYPE</span> <span class="text-slate-900">MANUAL ROWING</span></div>
+                        <div class="flex justify-between pb-2"><span>FRAME</span> <span class="text-slate-900">ALUMINUM 6061-T6</span></div>
+                    </div>
+                </div>
+
+                <!-- INTELLIGENCE HUB -->
+                <div class="bg-teal-900 rounded-3xl p-8 shadow-xl text-white">
+                    <h3 class="text-[10px] font-black uppercase tracking-[0.2em] text-teal-400/60 mb-6">Intelligence Files</h3>
+                    <nav class="flex flex-col space-y-6">
+                        <a href="mobility_prd.md" target="_blank" class="flex items-center text-xs font-bold hover:text-teal-400 transition group">
+                            <span class="w-8 h-8 flex items-center justify-center bg-white/10 rounded-xl mr-4 group-hover:bg-teal-500 transition-all font-black text-[10px]">01</span>
+                            MASTER PRD
+                        </a>
+                        <a href="research_tristar_report.md" target="_blank" class="flex items-center text-xs font-bold hover:text-teal-400 transition group">
+                            <span class="w-8 h-8 flex items-center justify-center bg-white/10 rounded-xl mr-4 group-hover:bg-teal-500 transition-all font-black text-[10px]">02</span>
+                            TRI-STAR RESEARCH
+                        </a>
+                        <a href="mobility_tasks.md" target="_blank" class="flex items-center text-xs font-bold hover:text-teal-400 transition group">
+                            <span class="w-8 h-8 flex items-center justify-center bg-white/10 rounded-xl mr-4 group-hover:bg-teal-500 transition-all font-black text-[10px]">03</span>
+                            TASK ROADMAP
+                        </a>
+                    </nav>
+                </div>
+            </div>
+
+            <!-- MAIN CONTENT: ROADMAP & BLUEPRINT -->
+            <div class="lg:col-span-8 space-y-8">
+                
+                <!-- IMPLEMENTATION ROADMAP -->
+                <div class="bg-white border border-slate-200 rounded-3xl p-10 shadow-sm relative">
+                    <h3 class="text-xs font-black uppercase tracking-widest text-teal-600 mb-10">Step-by-Step Implementation</h3>
+                    
+                    <div class="relative pl-12 space-y-12">
+                        <div class="roadmap-line"></div>
+                        
+                        <!-- Phase 1 -->
+                        <div class="relative">
+                            <div class="absolute -left-12 w-8 h-8 bg-teal-500 rounded-full border-4 border-white flex items-center justify-center text-[10px] font-black text-white shadow-lg">✓</div>
+                            <h4 class="font-black text-lg uppercase tracking-wide text-slate-900 mb-2">Geometric Validation <span class="ml-2 text-[10px] px-2 py-1 bg-white border border-teal-200 text-teal-600 rounded">COMPLETED</span></h4>
+                            <p class="text-slate-500 text-sm leading-relaxed">Verified Tri-Star arm lengths (150mm) and wheel diameters (300mm) against 20cm stair risings with a 100mm safety margin.</p>
+                        </div>
+
+                        <!-- Phase 2 -->
+                        <div class="relative">
+                            <div class="absolute -left-12 w-8 h-8 bg-teal-500 rounded-full border-4 border-white flex items-center justify-center text-[10px] font-black text-white shadow-lg">✓</div>
+                            <h4 class="font-black text-lg uppercase tracking-wide text-slate-900 mb-2">CAD Drafting & BOM <span class="ml-2 text-[10px] px-2 py-1 bg-white border border-teal-200 text-teal-600 rounded">COMPLETED</span></h4>
+                            <p class="text-slate-500 text-sm leading-relaxed">Detailed technical schematics and Bill of Materials finalized for the $650$mm silent rowing linkage and $12$" pneumatic drive system.</p>
+                        </div>
+
+                        <!-- Phase 3 -->
+                        <div class="relative opacity-40">
+                            <div class="absolute -left-12 w-8 h-8 bg-slate-300 rounded-full border-4 border-white flex items-center justify-center text-[10px] font-black text-white">3</div>
+                            <h4 class="font-black text-lg uppercase tracking-wide text-slate-900 mb-2">Cardboard Prototype (1:4)</h4>
+                            <p class="text-slate-500 text-sm leading-relaxed">Physical verification of the Tri-Star stepping logic and Rowing Leverage ratios using laser-cut cardboard components.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- MASTER BLUEPRINT -->
+                <div class="bg-slate-900 rounded-3xl overflow-hidden shadow-2xl p-4">
+                    <div class="bg-white/5 px-6 py-3 border-b border-white/5 flex justify-between items-center text-[10px] font-black text-teal-400 uppercase tracking-widest">
+                        <span>Digital Schematic ID: AT-77-M</span>
+                        <span>01/01</span>
+                    </div>
+                    <div class="p-4 bg-[#0d1b2a] rounded-2xl mt-4">
+                        <img src="blueprint.png" class="w-full h-auto rounded-xl opacity-90 hover:opacity-100 transition brightness-110">
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- FOOTER -->
+        <div class="text-center py-12 border-t border-slate-200">
+            <div class="text-[10px] font-black tracking-[0.5em] uppercase text-slate-400">Redcliffe Engineering personal Workspace // 2026 // RAkesh Tripathi</div>
+        </div>
+
+    </div>
+
+    <script>
+        function toggleTheme() {
+            const body = document.getElementById('mainBody');
+            const icon = document.getElementById('themeIcon');
+            const isDark = body.classList.toggle('dark');
+            
+            if (isDark) {
+                body.classList.remove('bg-slate-50', 'text-slate-900');
+                body.classList.add('bg-[#0a192f]', 'text-slate-100');
+                icon.innerText = '🌙';
+            } else {
+                body.classList.add('bg-slate-50', 'text-slate-900');
+                body.classList.remove('bg-[#0a192f]', 'text-slate-100');
+                icon.innerText = '☀️';
+            }
+        }
+    </script>
+</body>
+</html>
